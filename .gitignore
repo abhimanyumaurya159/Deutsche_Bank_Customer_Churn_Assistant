@@ -1,0 +1,45 @@
+# ─────────────────────────────────────────────────────────────
+#  SECRETS: never commit these. The Gemini API key lives in
+#  .streamlit/secrets.toml; only the .example template is public.
+# ─────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service_account*.json
+
+# Python cache / build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# SQLite side files (the .db files themselves are small synthetic data and ARE committed)
+*.db-journal
+*.db-wal
+*.db-shm
